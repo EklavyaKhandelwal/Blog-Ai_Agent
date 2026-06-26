@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Application data & outputs
+output/
+images/
+blog_history.json
+
+# IDEs
+.vscode/
+.idea/
